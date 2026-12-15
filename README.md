@@ -2,7 +2,7 @@
 
 Full-stack engineer and founder. I build production systems in **Rust**, **TypeScript** and **Solidity**.
 
-I spent the last three years as founder and lead engineer at Carrot Labs, building Metrom, an web3 incentives platform that ran 260+ campaigns for 23,000+ wallets across 20+ EVM chains, with deployments in Aptos, Sui and Solana.
+I spent the last three years as founder and lead engineer at Carrot Labs, building Metrom, a web3 incentives platform that ran 260+ campaigns for 23,000+ wallets across 20+ EVM chains and Aptos, with versions ready for Sui and Solana.
 
 ### Selected work
 
